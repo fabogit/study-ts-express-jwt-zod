@@ -1,5 +1,5 @@
 {
-  "name": "ts-express-mongoose-jwt-zod",
+  "name": "study-ts-express-jwt-zod",
   "version": "1.0.0",
   "description": "rest API",
   "main": "app.ts",
