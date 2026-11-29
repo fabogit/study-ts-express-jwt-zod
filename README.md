@@ -1,4 +1,4 @@
-# study-ts-express-jwt-zod
+# ts-express-jwt-zod
 
 > An end-to-end type-safe TypeScript REST API featuring Express, Mongoose ODM, asymmetric RSA JWT authentication with refresh token rotation, and Zod schema validation.
 
@@ -8,13 +8,13 @@
 
 ## 📌 Architecture & Overview
 
-`ts-express-mongoose-jwt-zod` implements an authentication and user management API engineered entirely in strict TypeScript. It incorporates an asymmetric JSON Web Token (JWT) architecture leveraging RS256 private/public key pairs, refresh token rotation, persistent session management via MongoDB, and runtime schema parsing via Zod.
+`ts-express-jwt-zod` implements an authentication and user management API engineered entirely in strict TypeScript. It incorporates an asymmetric JSON Web Token (JWT) architecture leveraging RS256 private/public key pairs, refresh token rotation, persistent session management via MongoDB, and runtime schema parsing via Zod.
 
 The system enforces a clean separation of concerns: input validation middleware intercept requests before reaching controllers, domain logic is isolated within dedicated service modules (`user.service.ts`, `session.service.ts`), and identity deserialization is handled via global Express middleware.
 
 ```
                                   +-----------------------------------------------+
-                                  |         ts-express-mongoose-jwt-zod           |
+                                  |              ts-express-jwt-zod               |
                                   |                 (Port: 1337)                  |
                                   |                                               |
 [ HTTP Client ]                   |  +--------------------+                       |
